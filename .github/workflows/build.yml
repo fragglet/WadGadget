@@ -40,10 +40,10 @@ jobs:
             sixel: false
             build_pdcurses: true
 
-          - name: macOS x86-64
+          - name: macOS
             os: macos-latest
             shell: bash
-            suffix: "-macos-arm64"
+            suffix: "-macos"
             sixel: true
 
     steps:
